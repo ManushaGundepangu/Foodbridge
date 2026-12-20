@@ -1,0 +1,6 @@
+enum: FoodRejectionReason
+values:
+  - spoiledFood
+  - badSmell
+  - damagedPackaging
+  - otherSafetyConcern

@@ -1,0 +1,21 @@
+class: FoodRecoveryCase
+table: food_recovery_case
+fields:
+  reportId: int, relation(parent=food_rejection_report)
+  quantity: double
+  quantityUnit: FoodQuantityUnit
+  safetyAssessment: FoodRecoverySafetyAssessment
+  suitabilityNotes: String
+  collectionAddress: String
+  collectionInstructions: String?
+  status: FoodRecoveryCaseStatus, default=awaitingOffers
+  finalOutcome: FoodRecoveryOutcome?
+  finalOutcomeNotes: String?
+  createdByAuthUserId: UuidValue?, scope=serverOnly
+  createdAt: DateTime, default=now
+  updatedAt: DateTime, default=now
+
+indexes:
+  food_recovery_case_report_unique_idx:
+    fields: reportId
+    unique: true

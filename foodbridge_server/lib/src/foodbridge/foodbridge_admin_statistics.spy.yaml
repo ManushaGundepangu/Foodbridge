@@ -1,0 +1,10 @@
+class: FoodBridgeAdminStatistics
+fields:
+  totalAccounts: int
+  donorAccounts: int
+  recipientAccounts: int
+  totalDonations: int
+  availableDonations: int
+  pendingRequests: int
+  approvedRequests: int
+  deliveredDonations: int

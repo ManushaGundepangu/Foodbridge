@@ -1,0 +1,17 @@
+class: FoodRecoveryCaseView
+fields:
+  caseId: int
+  reportId: int
+  donationName: String
+  quantity: double
+  quantityUnit: FoodQuantityUnit
+  safetyAssessment: FoodRecoverySafetyAssessment
+  suitabilityNotes: String
+  collectionAddress: String
+  collectionInstructions: String?
+  status: FoodRecoveryCaseStatus
+  outcome: FoodRecoveryOutcome?
+  outcomeNotes: String?
+  offers: List<FoodRecoveryAdminOfferView>
+  createdAt: DateTime
+  updatedAt: DateTime

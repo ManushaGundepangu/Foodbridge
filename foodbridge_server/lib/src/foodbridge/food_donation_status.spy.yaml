@@ -1,0 +1,8 @@
+enum: FoodDonationStatus
+values:
+  - available
+  - reserved
+  - pickedUp
+  - delivered
+  - cancelled
+  - expired

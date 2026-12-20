@@ -1,0 +1,5 @@
+enum: FoodRecoverySafetyAssessment
+values:
+  - suitableForAnimalFeed
+  - suitableForBiogasCompost
+  - unsafeForWasteTreatment

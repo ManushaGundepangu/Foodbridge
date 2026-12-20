@@ -1,0 +1,15 @@
+class: VolunteerDeliveryRequestView
+fields:
+  requestId: int
+  donationName: String
+  description: String?
+  category: FoodCategory?
+  foodType: FoodType?
+  requestedQuantity: double?
+  quantityUnit: FoodQuantityUnit?
+  pickupAddress: String?
+  pickupInstructions: String?
+  recipientName: String
+  recipientPhoneNumber: String?
+  deliveryAddress: String
+  status: RecipientFoodRequestStatus

@@ -1,0 +1,17 @@
+class: FoodRecoveryAdminDecision
+table: food_recovery_admin_decision
+fields:
+  reportId: int?, relation(parent=food_rejection_report)
+  recoveryCaseId: int?, relation(parent=food_recovery_case)
+  partnerId: int?, relation(parent=food_recovery_partner)
+  adminAuthUserId: UuidValue?, scope=serverOnly
+  action: FoodRecoveryAdminAction
+  decision: String
+  notes: String?
+  createdAt: DateTime, default=now
+
+indexes:
+  food_recovery_admin_decision_report_idx:
+    fields: reportId, createdAt
+  food_recovery_admin_decision_case_idx:
+    fields: recoveryCaseId, createdAt

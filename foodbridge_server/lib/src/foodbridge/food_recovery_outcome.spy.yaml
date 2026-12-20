@@ -1,0 +1,6 @@
+enum: FoodRecoveryOutcome
+values:
+  - animalFeed
+  - biogas
+  - compost
+  - authorizedWasteTreatment

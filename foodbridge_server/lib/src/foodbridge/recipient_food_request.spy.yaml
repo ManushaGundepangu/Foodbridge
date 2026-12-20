@@ -1,0 +1,23 @@
+class: RecipientFoodRequest
+table: recipient_food_request
+fields:
+  donationId: int, relation(parent=food_donation)
+  ### Ownership is always derived from the authenticated user's profile.
+  recipientProfileId: int?, relation(parent=foodbridge_profile), scope=serverOnly
+  assignedVolunteerProfileId: int?, relation(parent=foodbridge_profile), scope=serverOnly
+  requestedQuantity: double
+  quantityUnit: FoodQuantityUnit
+  message: String?
+  status: RecipientFoodRequestStatus, default=pending
+  deliveryOtp: String?, unique, scope=serverOnly
+  deliveryOtpAttempts: int?, default=0, scope=serverOnly
+  ### Non-null only while pending, enforcing one pending request per recipient/donation.
+  pendingRequestKey: String?, unique, scope=serverOnly
+  createdAt: DateTime, default=now
+  updatedAt: DateTime, default=now
+
+indexes:
+  recipient_food_request_recipient_created_idx:
+    fields: recipientProfileId, createdAt
+  recipient_food_request_donation_status_idx:
+    fields: donationId, status

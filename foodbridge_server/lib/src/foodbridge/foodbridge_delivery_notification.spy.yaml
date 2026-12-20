@@ -1,0 +1,5 @@
+class: FoodBridgeDeliveryNotification
+fields:
+  title: String
+  message: String
+  requestId: int

@@ -1,0 +1,4 @@
+enum: FoodDonationSortOrder
+values:
+  - newest
+  - earliestExpiry

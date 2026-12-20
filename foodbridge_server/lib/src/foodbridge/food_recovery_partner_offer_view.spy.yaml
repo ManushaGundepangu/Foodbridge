@@ -1,0 +1,22 @@
+class: FoodRecoveryPartnerOfferView
+fields:
+  offerId: int
+  caseId: int
+  donationName: String
+  foodCategory: FoodCategory
+  quantity: double
+  quantityUnit: FoodQuantityUnit
+  pickupAddress: String
+  pickupInstructions: String?
+  expiresAt: DateTime
+  reason: FoodRejectionReason
+  feedback: String
+  safetyAssessment: FoodRecoverySafetyAssessment
+  suitabilityNotes: String
+  partnerCategory: FoodRecoveryPartnerCategory
+  status: FoodRecoveryOfferStatus
+  response: String?
+  offeredAt: DateTime
+  respondedAt: DateTime?
+  collectedAt: DateTime?
+  collectionNotes: String?

@@ -1,0 +1,5 @@
+class: FoodBridgeImpactStatistics
+fields:
+  totalDonations: int
+  availableDonations: int
+  deliveredDonations: int

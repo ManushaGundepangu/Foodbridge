@@ -1,0 +1,7 @@
+enum: FoodBridgeUserRole
+values:
+  - donor
+  - recipient
+  - volunteer
+  - admin
+  - partner

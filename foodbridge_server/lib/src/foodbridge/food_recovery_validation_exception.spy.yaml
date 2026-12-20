@@ -1,0 +1,3 @@
+exception: FoodRecoveryValidationException
+fields:
+  message: String

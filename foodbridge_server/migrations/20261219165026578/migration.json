@@ -1,0 +1,74 @@
+{
+  "__className__": "serverpod.DatabaseMigration",
+  "actions": [
+    {
+      "__className__": "serverpod.DatabaseMigrationAction",
+      "type": "alterTable",
+      "alterTable": {
+        "__className__": "serverpod.TableMigration",
+        "name": "foodbridge_profile",
+        "schema": "public",
+        "addColumns": [
+          {
+            "__className__": "serverpod.ColumnDefinition",
+            "name": "shareLocationForMatching",
+            "fieldName": "shareLocationForMatching",
+            "columnType": 1,
+            "isNullable": false,
+            "columnDefault": "false",
+            "dartType": "bool"
+          },
+          {
+            "__className__": "serverpod.ColumnDefinition",
+            "name": "locationLatitude",
+            "fieldName": "locationLatitude",
+            "columnType": 3,
+            "isNullable": true,
+            "dartType": "double?"
+          },
+          {
+            "__className__": "serverpod.ColumnDefinition",
+            "name": "locationLongitude",
+            "fieldName": "locationLongitude",
+            "columnType": 3,
+            "isNullable": true,
+            "dartType": "double?"
+          },
+          {
+            "__className__": "serverpod.ColumnDefinition",
+            "name": "locationSource",
+            "fieldName": "locationSource",
+            "columnType": 0,
+            "isNullable": true,
+            "dartType": "protocol:FoodBridgeLocationSource?"
+          },
+          {
+            "__className__": "serverpod.ColumnDefinition",
+            "name": "locationPrecision",
+            "fieldName": "locationPrecision",
+            "columnType": 0,
+            "isNullable": true,
+            "dartType": "protocol:FoodBridgeLocationPrecision?"
+          },
+          {
+            "__className__": "serverpod.ColumnDefinition",
+            "name": "locationUpdatedAt",
+            "fieldName": "locationUpdatedAt",
+            "columnType": 4,
+            "isNullable": true,
+            "dartType": "DateTime?"
+          }
+        ],
+        "deleteColumns": [],
+        "modifyColumns": [],
+        "addIndexes": [],
+        "deleteIndexes": [],
+        "addForeignKeys": [],
+        "deleteForeignKeys": [],
+        "warnings": []
+      }
+    }
+  ],
+  "warnings": [],
+  "migrationApiVersion": 1
+}

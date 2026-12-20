@@ -1,0 +1,8 @@
+enum: RecipientFoodRequestStatus
+values:
+  - pending
+  - approved
+  - pickedUp
+  - delivered
+  - rejected
+  - cancelled

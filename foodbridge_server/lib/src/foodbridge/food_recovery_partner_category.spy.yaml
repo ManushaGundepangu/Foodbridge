@@ -1,0 +1,5 @@
+enum: FoodRecoveryPartnerCategory
+values:
+  - animalFeedDairyFarm
+  - biogasCompost
+  - authorizedWasteTreatment

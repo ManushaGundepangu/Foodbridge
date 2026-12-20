@@ -1,0 +1,3 @@
+exception: RecipientFoodValidationException
+fields:
+  message: String

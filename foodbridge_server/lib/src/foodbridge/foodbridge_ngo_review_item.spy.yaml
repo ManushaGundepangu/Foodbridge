@@ -1,0 +1,11 @@
+class: FoodBridgeNgoReviewItem
+fields:
+  profileId: int
+  applicantName: String
+  email: String?
+  accountRole: FoodBridgeAccountRole
+  organizationType: FoodBridgeOrganizationType
+  organizationName: String
+  city: String
+  state: String
+  createdAt: DateTime

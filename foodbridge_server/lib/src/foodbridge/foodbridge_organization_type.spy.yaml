@@ -1,0 +1,11 @@
+enum: FoodBridgeOrganizationType
+values:
+  - restaurant
+  - hostel
+  - household
+  - weddingFunctionHall
+  - ngo
+  - orphanage
+  - oldAgeHome
+  - charityOrganization
+  - other

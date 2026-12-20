@@ -1,0 +1,8 @@
+enum: FoodRecoveryCaseStatus
+values:
+  - awaitingOffers
+  - offering
+  - allocated
+  - collected
+  - completed
+  - cancelled

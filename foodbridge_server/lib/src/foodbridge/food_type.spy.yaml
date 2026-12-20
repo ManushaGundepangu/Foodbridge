@@ -1,0 +1,5 @@
+enum: FoodType
+values:
+  - vegetarian
+  - nonVegetarian
+  - vegan

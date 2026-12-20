@@ -1,0 +1,4 @@
+enum: FoodBridgeLocationPrecision
+values:
+  - area
+  - userProvided

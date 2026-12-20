@@ -1,0 +1,9 @@
+class: FoodRecoveryPartnerView
+fields:
+  partnerId: int
+  organizationName: String
+  email: String?
+  category: FoodRecoveryPartnerCategory
+  isVerified: bool
+  isActive: bool
+  createdAt: DateTime

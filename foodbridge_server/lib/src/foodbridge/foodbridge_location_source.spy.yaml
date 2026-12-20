@@ -1,0 +1,4 @@
+enum: FoodBridgeLocationSource
+values:
+  - openCage
+  - manual

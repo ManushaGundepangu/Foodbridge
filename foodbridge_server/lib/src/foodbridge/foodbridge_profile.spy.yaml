@@ -1,0 +1,29 @@
+class: FoodBridgeProfile
+table: foodbridge_profile
+fields:
+  ### The authentication user this FoodBridge profile belongs to.
+  authUser: module:serverpod_auth_core:AuthUser?, relation(optional,onDelete=Cascade), scope=serverOnly
+  fullName: String
+  email: String?
+  phoneNumber: String
+  accountRole: FoodBridgeAccountRole
+  organizationName: String
+  organizationType: FoodBridgeOrganizationType
+  address: String
+  city: String
+  state: String
+  postalCode: String
+  shareLocationForMatching: bool, default=false
+  ### Exact coordinates and geocoding metadata are available to server code only.
+  locationLatitude: double?, scope=serverOnly
+  locationLongitude: double?, scope=serverOnly
+  locationSource: FoodBridgeLocationSource?, scope=serverOnly
+  locationPrecision: FoodBridgeLocationPrecision?, scope=serverOnly
+  locationUpdatedAt: DateTime?, scope=serverOnly
+  ngoVerificationStatus: NgoVerificationStatus, default=notApplicable
+  createdAt: DateTime, default=now
+
+indexes:
+  foodbridge_profile_auth_user_id_unique_idx:
+    fields: authUserId
+    unique: true

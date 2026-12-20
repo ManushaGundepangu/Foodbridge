@@ -1,0 +1,8 @@
+enum: FoodRecoveryOfferStatus
+values:
+  - offered
+  - accepted
+  - rejected
+  - withdrawn
+  - collected
+  - completed

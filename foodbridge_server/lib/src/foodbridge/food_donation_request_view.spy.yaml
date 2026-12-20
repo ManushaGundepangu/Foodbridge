@@ -1,0 +1,16 @@
+class: FoodDonationRequestView
+fields:
+  requestId: int
+  donationId: int
+  donationName: String
+  recipientName: String
+  recipientOrganizationName: String
+  recipientOrganizationType: FoodBridgeOrganizationType
+  requestedQuantity: double
+  quantityUnit: FoodQuantityUnit
+  message: String?
+  status: RecipientFoodRequestStatus
+  createdAt: DateTime
+  updatedAt: DateTime
+  assignedVolunteerProfileId: int?
+  assignedVolunteerName: String?

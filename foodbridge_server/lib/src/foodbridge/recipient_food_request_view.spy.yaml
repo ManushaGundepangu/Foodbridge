@@ -1,0 +1,14 @@
+class: RecipientFoodRequestView
+fields:
+  requestId: int
+  donationId: int
+  donationName: String
+  donationExpiresAt: DateTime
+  requestedQuantity: double
+  quantityUnit: FoodQuantityUnit
+  message: String?
+  status: RecipientFoodRequestStatus
+  createdAt: DateTime
+  updatedAt: DateTime
+  donationStatus: FoodDonationStatus, default=available
+  deliveryOtp: String?

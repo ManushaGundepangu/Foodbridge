@@ -1,0 +1,6 @@
+class: FoodRecoveryAdminDecisionView
+fields:
+  action: FoodRecoveryAdminAction
+  decision: String
+  notes: String?
+  createdAt: DateTime

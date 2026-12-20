@@ -1,0 +1,7 @@
+enum: FoodRejectionReportStatus
+values:
+  - pending
+  - awaitingRecovery
+  - inRecovery
+  - resolved
+  - dismissed

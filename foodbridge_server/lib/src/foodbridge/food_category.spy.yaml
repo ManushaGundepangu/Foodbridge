@@ -1,0 +1,9 @@
+enum: FoodCategory
+values:
+  - rice
+  - meals
+  - snacks
+  - fruits
+  - vegetables
+  - bakery
+  - other

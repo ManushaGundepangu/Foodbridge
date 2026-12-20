@@ -1,0 +1,5 @@
+enum: FoodBridgeAccountRole
+values:
+  - donor
+  - recipient
+  - volunteer

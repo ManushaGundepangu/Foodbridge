@@ -1,0 +1,102 @@
+{
+  "__className__": "serverpod.DatabaseMigration",
+  "actions": [
+    {
+      "__className__": "serverpod.DatabaseMigrationAction",
+      "type": "alterTable",
+      "alterTable": {
+        "__className__": "serverpod.TableMigration",
+        "name": "recipient_food_request",
+        "schema": "public",
+        "addColumns": [
+          {
+            "__className__": "serverpod.ColumnDefinition",
+            "name": "assignedVolunteerProfileId",
+            "fieldName": "assignedVolunteerProfileId",
+            "columnType": 6,
+            "isNullable": true,
+            "dartType": "int?"
+          },
+          {
+            "__className__": "serverpod.ColumnDefinition",
+            "name": "deliveryOtp",
+            "fieldName": "deliveryOtp",
+            "columnType": 0,
+            "isNullable": true,
+            "dartType": "String?"
+          },
+          {
+            "__className__": "serverpod.ColumnDefinition",
+            "name": "deliveryOtpAttempts",
+            "fieldName": "deliveryOtpAttempts",
+            "columnType": 6,
+            "isNullable": true,
+            "columnDefault": "0",
+            "dartType": "int?"
+          }
+        ],
+        "deleteColumns": [],
+        "modifyColumns": [],
+        "addIndexes": [
+          {
+            "__className__": "serverpod.IndexDefinition",
+            "indexName": "recipient_food_request__deliveryOtp__unique_idx",
+            "elements": [
+              {
+                "__className__": "serverpod.IndexElementDefinition",
+                "type": 0,
+                "definition": "deliveryOtp"
+              }
+            ],
+            "type": "btree",
+            "isUnique": true,
+            "isPrimary": false
+          }
+        ],
+        "deleteIndexes": [],
+        "addForeignKeys": [
+          {
+            "__className__": "serverpod.ForeignKeyDefinition",
+            "constraintName": "recipient_food_request_fk_2",
+            "columns": [
+              "assignedVolunteerProfileId"
+            ],
+            "referenceTable": "foodbridge_profile",
+            "referenceTableSchema": "public",
+            "referenceColumns": [
+              "id"
+            ],
+            "onUpdate": 3,
+            "onDelete": 3
+          }
+        ],
+        "deleteForeignKeys": [],
+        "warnings": [
+          {
+            "__className__": "serverpod.DatabaseMigrationWarning",
+            "type": "uniqueIndexCreated",
+            "message": "Unique index \"recipient_food_request__deliveryOtp__unique_idx\" is added to table \"recipient_food_request\". If there are existing rows with duplicate values, this migration will fail.",
+            "table": "recipient_food_request",
+            "columns": [
+              "deliveryOtp"
+            ],
+            "destrucive": false
+          }
+        ]
+      }
+    }
+  ],
+  "warnings": [
+    {
+      "__className__": "serverpod.DatabaseMigrationWarning",
+      "type": "uniqueIndexCreated",
+      "message": "Unique index \"recipient_food_request__deliveryOtp__unique_idx\" is added to table \"recipient_food_request\". If there are existing rows with duplicate values, this migration will fail.",
+      "table": "recipient_food_request",
+      "columns": [
+        "deliveryOtp"
+      ],
+      "destrucive": false
+    }
+  ],
+  "migrationApiVersion": 1
+}

@@ -1,0 +1,25 @@
+class: FoodRecoveryAdminReportView
+fields:
+  reportId: int
+  recipientFoodRequestId: int
+  donationId: int
+  donationName: String
+  foodCategory: FoodCategory
+  foodType: FoodType
+  quantity: double
+  quantityUnit: FoodQuantityUnit
+  donorOrganizationName: String
+  recipientName: String
+  recipientOrganizationName: String
+  reason: FoodRejectionReason
+  description: String
+  photoReference: String?
+  status: FoodRejectionReportStatus
+  preparationAt: DateTime
+  expiresAt: DateTime
+  pickupAddress: String
+  pickupInstructions: String?
+  recoveryCaseId: int?
+  decisions: List<FoodRecoveryAdminDecisionView>
+  createdAt: DateTime
+  updatedAt: DateTime

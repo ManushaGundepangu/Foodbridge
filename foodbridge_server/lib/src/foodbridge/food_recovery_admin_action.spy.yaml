@@ -1,0 +1,9 @@
+enum: FoodRecoveryAdminAction
+values:
+  - partnerRegistered
+  - partnerVerified
+  - partnerSuspended
+  - reportReviewed
+  - reportDismissed
+  - offersSent
+  - finalOutcomeRecorded

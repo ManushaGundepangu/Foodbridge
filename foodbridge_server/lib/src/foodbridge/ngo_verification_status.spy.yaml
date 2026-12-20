@@ -1,0 +1,6 @@
+enum: NgoVerificationStatus
+values:
+  - notApplicable
+  - pending
+  - approved
+  - rejected

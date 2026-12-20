@@ -1,0 +1,15 @@
+class: FoodRecoveryAdminOfferView
+fields:
+  offerId: int
+  partnerId: int
+  partnerOrganizationName: String
+  category: FoodRecoveryPartnerCategory
+  status: FoodRecoveryOfferStatus
+  quantity: double
+  quantityUnit: FoodQuantityUnit
+  response: String?
+  offeredAt: DateTime
+  respondedAt: DateTime?
+  collectedAt: DateTime?
+  collectionNotes: String?
+  completedAt: DateTime?

@@ -1,0 +1,18 @@
+class: FoodRecoveryPartner
+table: food_recovery_partner
+fields:
+  profileId: int?, relation(parent=foodbridge_profile), scope=serverOnly
+  category: FoodRecoveryPartnerCategory
+  isVerified: bool, default=false
+  isActive: bool, default=true
+  verifiedByAuthUserId: UuidValue?, scope=serverOnly
+  verifiedAt: DateTime?
+  createdAt: DateTime, default=now
+  updatedAt: DateTime, default=now
+
+indexes:
+  food_recovery_partner_profile_unique_idx:
+    fields: profileId
+    unique: true
+  food_recovery_partner_category_status_idx:
+    fields: category, isVerified, isActive

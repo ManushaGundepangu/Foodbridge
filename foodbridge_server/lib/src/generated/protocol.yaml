@@ -1,0 +1,68 @@
+emailIdp:
+  - startOtpLogin:
+  - verifyOtpLoginCode:
+  - finishOtpLogin:
+  - finishOtpRegistration:
+  - login:
+  - startRegistration:
+  - verifyRegistrationCode:
+  - finishRegistration:
+  - startPasswordReset:
+  - verifyPasswordResetCode:
+  - finishPasswordReset:
+  - hasAccount:
+jwtRefresh:
+  - refreshAccessToken:
+foodDonation:
+  - createDonation:
+  - getMyDonations:
+  - getMyDonation:
+  - updateDonation:
+  - cancelDonation:
+  - getIncomingRequests:
+  - getAvailableVolunteers:
+  - assignVolunteer:
+  - approveRequest:
+  - rejectRequest:
+  - markRequestPickedUp:
+  - markRequestDelivered:
+  - getMyAssignedDeliveryRequests:
+  - confirmRequestDelivery:
+  - listenForMyDeliveryNotifications:
+foodRecoveryAdmin:
+  - getReports:
+  - getPartners:
+  - registerPartner:
+  - setPartnerStatus:
+  - reviewReport:
+  - dismissReport:
+  - sendOffers:
+  - getRecoveryCases:
+  - recordFinalOutcome:
+foodRecovery:
+  - submitRejectionReport:
+  - updateMyRejectionReport:
+  - getMyRejectionReports:
+  - getMyDonationRejectionReports:
+  - getMyRecoveryOffers:
+  - respondToRecoveryOffer:
+  - markOfferCollected:
+foodBridgeProfile:
+  - getCurrentRole:
+  - getMine:
+  - saveMine:
+foodBridgeStatistics:
+  - getImpactStatistics:
+  - getAdminStatistics:
+ngoVerification:
+  - pendingReviews:
+  - setStatus:
+  - setProfileStatus:
+recipientFood:
+  - discoverAvailableDonations:
+  - getDonationDetails:
+  - submitRequest:
+  - getMyRequests:
+  - cancelRequest:
+greeting:
+  - hello:

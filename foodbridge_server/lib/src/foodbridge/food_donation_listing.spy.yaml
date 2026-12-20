@@ -1,0 +1,17 @@
+class: FoodDonationListing
+fields:
+  donationId: int
+  foodName: String
+  description: String?
+  category: FoodCategory
+  foodType: FoodType
+  quantity: double
+  quantityUnit: FoodQuantityUnit
+  peopleServed: int?
+  preparationAt: DateTime
+  expiresAt: DateTime
+  pickupAddress: String
+  pickupInstructions: String?
+  donorOrganizationName: String
+  donorOrganizationType: FoodBridgeOrganizationType
+  createdAt: DateTime

@@ -1,0 +1,4 @@
+class: FoodBridgeVolunteerView
+fields:
+  profileId: int
+  fullName: String

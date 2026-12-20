@@ -1,0 +1,20 @@
+class: FoodRecoveryOffer
+table: food_recovery_offer
+fields:
+  recoveryCaseId: int, relation(parent=food_recovery_case)
+  partnerId: int, relation(parent=food_recovery_partner)
+  status: FoodRecoveryOfferStatus, default=offered
+  response: String?
+  offeredAt: DateTime, default=now
+  respondedAt: DateTime?
+  collectedAt: DateTime?
+  collectionNotes: String?
+  completedAt: DateTime?
+  updatedAt: DateTime, default=now
+
+indexes:
+  food_recovery_offer_case_partner_unique_idx:
+    fields: recoveryCaseId, partnerId
+    unique: true
+  food_recovery_offer_partner_status_idx:
+    fields: partnerId, status

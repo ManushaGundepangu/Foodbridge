@@ -1,0 +1,3 @@
+exception: FoodDonationValidationException
+fields:
+  message: String

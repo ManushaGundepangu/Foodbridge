@@ -1,0 +1,25 @@
+class: FoodDonation
+table: food_donation
+fields:
+  ### The donor profile is set from the authenticated account on the server.
+  donorProfileId: int?, relation(parent=foodbridge_profile), scope=serverOnly
+  foodName: String
+  description: String?
+  category: FoodCategory
+  foodType: FoodType
+  quantity: double
+  remainingQuantity: double, default=0
+  quantityUnit: FoodQuantityUnit
+  peopleServed: int?
+  preparationAt: DateTime
+  expiresAt: DateTime
+  pickupAddress: String
+  pickupInstructions: String?
+  safetyDeclarationAccepted: bool
+  status: FoodDonationStatus, default=available
+  createdAt: DateTime, default=now
+  updatedAt: DateTime, default=now
+
+indexes:
+  food_donation_donor_profile_idx:
+    fields: donorProfileId

@@ -1,0 +1,20 @@
+class: FoodRejectionReport
+table: food_rejection_report
+fields:
+  recipientFoodRequestId: int, relation(parent=recipient_food_request)
+  donationId: int, relation(parent=food_donation)
+  ### Ownership is always derived from the authenticated recipient profile.
+  recipientProfileId: int?, relation(parent=foodbridge_profile), scope=serverOnly
+  reason: FoodRejectionReason
+  description: String
+  photoReference: String?
+  status: FoodRejectionReportStatus, default=pending
+  createdAt: DateTime, default=now
+  updatedAt: DateTime, default=now
+
+indexes:
+  food_rejection_report_request_unique_idx:
+    fields: recipientFoodRequestId
+    unique: true
+  food_rejection_report_donation_status_idx:
+    fields: donationId, status
